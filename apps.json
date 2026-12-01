@@ -36,12 +36,12 @@
     {
       "id": "hub",
       "name": "VIP Hub",
-      "version": "0.1.12",
-      "notes": "Neu: Der Rewind-Feed im Hub. Kachel „Feed“ in der Leiste mit Zahl neuer Clips, Clip der Woche, Durchswipen, Likes und Reaktionen.",
+      "version": "0.1.13",
+      "notes": "Feed: Klick neben den Clip schließt das Durchswipen. Fix: Die Feed-Kachel konnte beim Start kurz fehlen.",
       "desc": "Alle VIP-Apps an einem Ort, wer gerade online ist und was es Neues gibt.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/hub/VIP-Hub-Setup-0.1.12.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/hub/VIP-Hub-Setup-0.1.13.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/hub/",
-      "released": "2026-12-01T03:17:44.169Z"
+      "released": "2026-12-01T03:32:04.300Z"
     },
     {
       "id": "mixer",
