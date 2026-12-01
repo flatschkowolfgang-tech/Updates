@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.6.23",
-      "notes": "Feed neu: Clip der Woche ganz oben, „Neu seit deinem letzten Besuch“ zum Durchswipen (wie TikTok, aber mit Ende), Likes und Reaktionen 🔥😂💀😮, Sortieren nach Beliebt. Der Feed ist jetzt der erste Tab.",
+      "version": "0.6.24",
+      "notes": "Feed: Klick neben den Clip schließt das Durchswipen.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.6.23.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.6.24.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-01T03:15:12.018Z",
+      "released": "2026-12-01T03:36:08.324Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [
