@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.6.25",
-      "notes": "Leistung: Im Tray braucht VIP Rewind jetzt rund 6x weniger CPU. Die Oberfläche wird beim Schließen abgebaut und beim Öffnen in einer halben Sekunde neu geladen; Aufnahme und F8 laufen ganz normal weiter.",
+      "version": "0.6.26",
+      "notes": "Clip der Woche auf der Bühne: Der Clip der Woche läuft jetzt auf einer eigenen 3D-Bühne mit LED-Leinwand, Lichtshow und VIP-Flammen. Titel, Likes und Reaktionen stehen in einer Bubble darunter.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.6.25.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.6.26.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-09T14:06:19.063Z",
+      "released": "2026-12-13T19:04:57.994Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [
