@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.7.0",
-      "notes": "Rewind Cinema: Rewind ist komplett neu gestaltet. Dein letzter Clip groß wie ein Kinoplakat, der Feed als Kino-Saal mit dem Clip der Woche auf der Bühne, unten das Dock mit F8. Über „Anpassen“ oben rechts wählst du Hintergrund und Bewegung. Außerdem lässt sich die Zeitleiste beim Ansehen jetzt ziehen.",
+      "version": "0.7.1",
+      "notes": "Clip ansehen ohne Ablenkung: Die obere Leiste ist beim Ansehen ausgeblendet (Maus an den oberen Rand holt sie zurück), und sobald die Maus das Fenster verlässt, verschwinden auch Leiste, Pfeile und Schließen. Ein einzelner Clip in einer Reihe ist jetzt eine normale große Karte statt der langen Breitwand. Das Plakat oben blendet weiter unten aus, so siehst du mehr vom Clip.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.0.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.1.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-21T08:37:24.379Z",
+      "released": "2026-12-21T08:58:54.512Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [
