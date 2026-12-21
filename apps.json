@@ -36,12 +36,12 @@
     {
       "id": "hub",
       "name": "VIP Hub",
-      "version": "0.1.14",
-      "notes": "Clip der Woche auf der Bühne: Im Feed läuft der Clip der Woche jetzt auf einer eigenen 3D-Bühne mit LED-Leinwand, Lichtshow und VIP-Flammen. Titel, Likes und Reaktionen stehen in einer Bubble darunter.",
+      "version": "0.1.15",
+      "notes": "Neuer Look: Hero, Karussell oder Vitrine mit Hintergründen (Pastell-Dünen, Sakura, Neon oder dein PC-Hintergrund) – alles über „Anpassen“. Neue Lounge-Spalte zeigt, wer online und im Voice ist. Spiele-Seite mit Weiterspielen und allen Spielen.",
       "desc": "Alle VIP-Apps an einem Ort, wer gerade online ist und was es Neues gibt.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/hub/VIP-Hub-Setup-0.1.14.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/hub/VIP-Hub-Setup-0.1.15.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/hub/",
-      "released": "2026-12-13T19:07:49.486Z"
+      "released": "2026-12-21T06:39:45.756Z"
     },
     {
       "id": "mixer",
