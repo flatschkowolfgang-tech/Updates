@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.7.1",
-      "notes": "Clip ansehen ohne Ablenkung: Die obere Leiste ist beim Ansehen ausgeblendet (Maus an den oberen Rand holt sie zurück), und sobald die Maus das Fenster verlässt, verschwinden auch Leiste, Pfeile und Schließen. Ein einzelner Clip in einer Reihe ist jetzt eine normale große Karte statt der langen Breitwand. Das Plakat oben blendet weiter unten aus, so siehst du mehr vom Clip.",
+      "version": "0.7.2",
+      "notes": "Clip ansehen ohne schwarze Balken: Der Clip sitzt jetzt mittig und ist immer ganz zu sehen (in breiten Fenstern wurde vorher unten ein Stück abgeschnitten). Passt das Fenster nicht genau zum Clip, füllt ein verschwommenes Standbild den Rand statt schwarzer Balken. Außerdem stimmt der Punkt auf der Zeitleiste jetzt auch nach dem Ändern der Fenstergröße.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.1.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.2.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-21T08:58:54.512Z",
+      "released": "2026-12-21T09:11:51.863Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [
