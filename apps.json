@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.7.3",
-      "notes": "Clip ansehen im ganzen Fenster: Der Clip füllt jetzt immer das ganze Fenster, ohne Ränder (an den Kanten wird höchstens minimal abgeschnitten, nichts wird verzerrt). Nur wenn das Fenster ein ganz anderes Format hat, wird der Clip ganz gezeigt, mit verschwommenem Rand.",
+      "version": "0.7.4",
+      "notes": "Neue Ansicht zum Clips schauen: Ein Clip öffnet sich jetzt als Leinwand mitten über der App, darunter Zeitleiste, Titel und Knöpfe. Neu: Vollbild-Modus über den Knopf neben dem Ton, mit der Taste F oder per Doppelklick aufs Video. Im Vollbild verschwinden Bedienung und Mauszeiger, wenn du die Maus kurz nicht bewegst. Esc geht zurück in die kleine Ansicht, ein Klick neben die Leinwand schließt sie.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.3.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.4.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-21T09:36:12.878Z",
+      "released": "2026-12-21T09:47:04.600Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [
