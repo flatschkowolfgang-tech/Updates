@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.6.26",
-      "notes": "Clip der Woche auf der Bühne: Der Clip der Woche läuft jetzt auf einer eigenen 3D-Bühne mit LED-Leinwand, Lichtshow und VIP-Flammen. Titel, Likes und Reaktionen stehen in einer Bubble darunter.",
+      "version": "0.6.27",
+      "notes": "Tray-Fixes: Die Puffer-Anzeige zeigt nach dem Öffnen aus dem Tray den echten Stand statt 0, und die Clip-Töne kommen jetzt auch, wenn Rewind nur im Tray läuft.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.6.26.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.6.27.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-13T19:04:57.994Z",
+      "released": "2026-12-21T02:23:33.877Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [
