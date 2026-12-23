@@ -79,9 +79,9 @@
     {
       "id": "notch",
       "name": "VIP Notch",
-      "version": "0.1.4",
-      "notes": "Fix: Nach einem Vollbild-Spiel reagierte die Insel nicht mehr auf Klicks. Ursache war das Verstecken des Fensters – die Insel blendet sich jetzt selbst aus, das Fenster bleibt bestehen.",
-      "desc": "Die Dynamic Island für deinen PC: Musik, Uhrzeit und wer in der Lounge online ist.",
+      "version": "0.2.0",
+      "notes": "Ganz neuer Look mit fünf Designs zur Auswahl: Horizont, Welle, Abspann, Tropfen und Lichterkette. Falsche Meldungen, dass jemand den Call verlässt oder beitritt, sind behoben.",
+      "desc": "Oben am Bildschirm: Musik, Uhrzeit und wer in der Lounge online ist. In fünf Designs.",
       "tagline": "Oben am Bildschirm: deine Musik, die Uhrzeit und wer in der Lounge ist – einfach drüberfahren.",
       "feats": [
         [
@@ -101,14 +101,14 @@
         ],
         [
           "i-game",
-          "Spiele",
-          "verschwindet hinter Fenstern"
+          "Fünf Designs",
+          "von Horizont bis Lichterkette"
         ]
       ],
-      "info": "Wetter: nur wenn du beim ersten Start zustimmst. Dann liest VIP Notch deinen ungefähren Standort aus Windows und schickt ihn gerundet (ca. 10 km) an den Wetterdienst Open-Meteo. Gespeichert wird er nur auf deinem PC. Ausschalten jederzeit über das Zahnrad in der Insel.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/VIP-Notch-Setup-0.1.4.exe",
+      "info": "Wetter: nur wenn du beim ersten Start zustimmst. Dann liest VIP Notch deinen ungefähren Standort aus Windows und schickt ihn gerundet (ca. 10 km) an den Wetterdienst Open-Meteo. Gespeichert wird er nur auf deinem PC. Ausschalten jederzeit in den Einstellungen der Notch.",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/VIP-Notch-Setup-0.2.0.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/",
-      "released": "2026-11-26T18:43:03.078Z"
+      "released": "2026-12-23T15:33:20.277Z"
     }
   ]
 }
