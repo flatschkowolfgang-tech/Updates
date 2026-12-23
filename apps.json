@@ -79,8 +79,8 @@
     {
       "id": "notch",
       "name": "VIP Notch",
-      "version": "0.2.0",
-      "notes": "Ganz neuer Look mit fünf Designs zur Auswahl: Horizont, Welle, Abspann, Tropfen und Lichterkette. Falsche Meldungen, dass jemand den Call verlässt oder beitritt, sind behoben.",
+      "version": "0.2.1",
+      "notes": "Neuer Song wird jetzt immer angezeigt: kurz vor allen Fenstern und auch dann, wenn der Player ihn zuerst als pausiert meldet. Cover, die verspätet kommen, werden nachgeladen.",
       "desc": "Oben am Bildschirm: Musik, Uhrzeit und wer in der Lounge online ist. In fünf Designs.",
       "tagline": "Oben am Bildschirm: deine Musik, die Uhrzeit und wer in der Lounge ist – einfach drüberfahren.",
       "feats": [
@@ -106,9 +106,9 @@
         ]
       ],
       "info": "Wetter: nur wenn du beim ersten Start zustimmst. Dann liest VIP Notch deinen ungefähren Standort aus Windows und schickt ihn gerundet (ca. 10 km) an den Wetterdienst Open-Meteo. Gespeichert wird er nur auf deinem PC. Ausschalten jederzeit in den Einstellungen der Notch.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/VIP-Notch-Setup-0.2.0.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/VIP-Notch-Setup-0.2.1.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/",
-      "released": "2026-12-23T15:33:20.277Z"
+      "released": "2026-12-23T17:15:42.980Z"
     }
   ]
 }
