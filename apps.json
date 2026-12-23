@@ -79,15 +79,15 @@
     {
       "id": "notch",
       "name": "VIP Notch",
-      "version": "0.2.1",
-      "notes": "Neuer Song wird jetzt immer angezeigt: kurz vor allen Fenstern und auch dann, wenn der Player ihn zuerst als pausiert meldet. Cover, die verspätet kommen, werden nachgeladen.",
-      "desc": "Oben am Bildschirm: Musik, Uhrzeit und wer in der Lounge online ist. In fünf Designs.",
+      "version": "0.3.0",
+      "notes": "VIP Mixer in der Notch: Orbit mit all deinen Apps (zur Mitte ziehen = lauter, Klick = stumm) und Gesamtlautstärke mit dem Mausrad über der Notch. Dafür muss VIP Mixer installiert sein.",
+      "desc": "Oben am Bildschirm: Musik, Lautstärke, Uhrzeit und wer in der Lounge online ist. In fünf Designs.",
       "tagline": "Oben am Bildschirm: deine Musik, die Uhrzeit und wer in der Lounge ist – einfach drüberfahren.",
       "feats": [
         [
           "i-sound",
-          "Musik",
-          "Titel, Cover, Play und Pause"
+          "Musik & Mixer",
+          "Song steuern, Lautstärke je App (mit VIP Mixer)"
         ],
         [
           "i-users",
@@ -106,9 +106,9 @@
         ]
       ],
       "info": "Wetter: nur wenn du beim ersten Start zustimmst. Dann liest VIP Notch deinen ungefähren Standort aus Windows und schickt ihn gerundet (ca. 10 km) an den Wetterdienst Open-Meteo. Gespeichert wird er nur auf deinem PC. Ausschalten jederzeit in den Einstellungen der Notch.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/VIP-Notch-Setup-0.2.1.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/VIP-Notch-Setup-0.3.0.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/notch/",
-      "released": "2026-12-23T17:15:42.980Z"
+      "released": "2026-12-23T17:51:33.449Z"
     }
   ]
 }
