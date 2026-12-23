@@ -46,18 +46,18 @@
     {
       "id": "mixer",
       "name": "VIP Mixer",
-      "version": "0.2.2",
-      "notes": "Discord-Anmeldung jetzt direkt in der Discord-App (richtiges Konto, kein Browser-Login nötig). Kommt nichts, nochmal auf Anmelden klicken = Browser.",
+      "version": "0.3.0",
+      "notes": "Neues Design mit Schalter: Kino (Standard), Pult und Orbit. Dein Spiel liegt jetzt groß im Bild, dazu drei Hintergründe zur Auswahl.",
       "desc": "Lautstärke pro App, Ausgang und Mikro – wie am Mischpult.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/mixer/VIP-Mixer-Setup-0.2.2.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/mixer/VIP-Mixer-Setup-0.3.0.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/mixer/",
-      "released": "2026-11-29T22:24:51.843Z",
+      "released": "2026-12-23T02:38:04.685Z",
       "tagline": "Dein Sound, voll im Griff: jede App, jeder Ausgang und dein Mikro mit eigenem Regler.",
       "feats": [
         [
           "i-sound",
-          "Mischpult",
-          "jede App ein Regler"
+          "Ein Regler pro App",
+          "mit Live-Pegel"
         ],
         [
           "i-users",
@@ -71,8 +71,8 @@
         ],
         [
           "i-check",
-          "Leicht & schnell",
-          "kein Treiber, keine Extras"
+          "Drei Designs",
+          "Kino, Pult oder Orbit"
         ]
       ]
     },
