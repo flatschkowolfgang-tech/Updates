@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.7.7",
-      "notes": "Ton: Fehlt das gewählte Wiedergabe-Gerät (z. B. nach einem Voicemeeter-Update), nimmt Rewind das Standardgerät statt Stille auf und sagt Bescheid. Reißt die Aufnahme ab, verbindet sie sich von selbst neu. In den Ton-Einstellungen hat jedes Gerät einen eigenen Pegel. Clips: Umschalter „Nach Tagen“ mit der Einteilung von früher (Heute, Gestern, Vor 3 Tagen …).",
+      "version": "0.7.8",
+      "notes": "Ton mit Voicemeeter und ähnlichen Geräten: Rewind nimmt jetzt alle Kanäle auf und merkt, wenn ein Gerät Ton hat, aber nur Stille ankommt. Dann verbindet es neu oder nimmt den Ton direkt von den Programmen auf. Die Ton-Einstellungen zeigen das an.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.7.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.8.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-27T01:52:43.423Z",
+      "released": "2026-12-27T02:09:22.017Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [
