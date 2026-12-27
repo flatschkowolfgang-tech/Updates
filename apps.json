@@ -3,12 +3,12 @@
     {
       "id": "rewind",
       "name": "VIP Rewind",
-      "version": "0.7.9",
-      "notes": "Zwei neue Looks: Konsole und Galerie. Auswählen unter Anpassen, Cinema bleibt Standard. Dazu: Spielname statt leerer Stelle, wenn ein Logo fehlt, das Aufnahme-Menü verdeckt seinen Knopf nicht mehr, und die Clip-Liste baut sich bei vielen Clips schneller auf.",
+      "version": "0.7.10",
+      "notes": "Konsole: Die Kacheln sind nach dem Wechsel von einem anderen Look nicht mehr zerquetscht. Update-Fenster sehen ab jetzt je nach Art unterschiedlich aus: Optik, Funktion, Sicherheit oder behobene Fehler.",
       "desc": "Clips aus deinen Spielen – Hotkey drücken, die letzten Sekunden sind gesichert.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.9.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/VIP-Rewind-Setup-0.7.10.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/rewind/",
-      "released": "2026-12-27T16:11:21.974Z",
+      "released": "2026-12-27T16:37:27.233Z",
       "tagline": "Spiel einfach. Wenn was Krasses passiert, ist es schon gesichert.",
       "feats": [
         [

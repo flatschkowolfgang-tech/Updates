@@ -45,7 +45,7 @@ if (gh(["auth", "status"]).status !== 0) die("GitHub CLI ist nicht angemeldet. E
 
 const dir = path.resolve(a.dir);
 const setup = a.setup;
-const files = [setup, `${setup}.blockmap`, `${setup}.sig`, "latest.yml"].filter((f) => fs.existsSync(path.join(dir, f)));
+const files = [setup, `${setup}.blockmap`, `${setup}.sig`, "neu.json", "neu.json.sig", "latest.yml"].filter((f) => fs.existsSync(path.join(dir, f)));
 for (const f of [setup, "latest.yml"]) if (!files.includes(f)) die(`Datei fehlt: ${path.join(dir, f)}`);
 
 // ---------- 1. Release anlegen ----------
