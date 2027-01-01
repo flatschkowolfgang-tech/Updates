@@ -46,12 +46,12 @@
     {
       "id": "mixer",
       "name": "VIP Mixer",
-      "version": "0.3.0",
-      "notes": "Neues Design mit Schalter: Kino (Standard), Pult und Orbit. Dein Spiel liegt jetzt groß im Bild, dazu drei Hintergründe zur Auswahl.",
+      "version": "0.3.1",
+      "notes": "Stabiler: Der Ton-Helfer im Hintergrund stürzt nicht mehr ab, wenn Apps Ton an- oder ausmachen. Pegel und Regler bleiben dadurch nicht mehr zwischendurch stehen.",
       "desc": "Lautstärke pro App, Ausgang und Mikro – wie am Mischpult.",
-      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/mixer/VIP-Mixer-Setup-0.3.0.exe",
+      "download": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/mixer/VIP-Mixer-Setup-0.3.1.exe",
       "feed": "https://github.com/flatschkowolfgang-tech/Updates/releases/download/mixer/",
-      "released": "2026-12-23T02:38:04.685Z",
+      "released": "2027-01-01T20:21:00.327Z",
       "tagline": "Dein Sound, voll im Griff: jede App, jeder Ausgang und dein Mikro mit eigenem Regler.",
       "feats": [
         [
